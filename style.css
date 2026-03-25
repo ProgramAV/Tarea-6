@@ -1,0 +1,144 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+
+#menuToggle {
+  display: none;
+  background: #1e293b;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+
+#menu {
+  background: #020617;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+
+#menu ul {
+  list-style: none;
+  display: flex;
+}
+
+
+#menu li {
+  position: relative;
+}
+
+
+#menu a {
+  display: block;
+  padding: 14px 22px;
+  color: #e2e8f0;
+  text-decoration: none;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+
+#menu a:hover {
+  background: #1e293b;
+  color: #38bdf8;
+}
+
+
+#menu button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+
+#menu li ul {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #020617;
+  display: none;
+  flex-direction: column;
+  min-width: 200px;
+  border-radius: 6px;
+  overflow: hidden;
+  animation: fadeIn 0.2s ease;
+}
+
+#menu li ul li {
+  width: 100%;
+}
+
+#menu li.activo > ul {
+  display: flex;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+form {
+  margin: 20px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+form input,
+form select {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+form button {
+  background: #38bdf8;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+  #menuToggle {
+    display: block;
+    margin: 10px;
+  }
+
+  #menu ul {
+    display: none;
+    flex-direction: column;
+  }
+
+  #menu.activo ul {
+    display: flex;
+  }
+
+  #menu li ul {
+    position: relative;
+  }
+
+}

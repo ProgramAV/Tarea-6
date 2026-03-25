@@ -1,0 +1,45 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "nombre": "Inicio",
+      "enlace": "/inicio",
+      "icono": "🏠"
+    },
+    {
+      "id": 2,
+      "nombre": "Sobre Nosotros",
+      "enlace": "/sobre-nosotros",
+      "icono": "ℹ️"
+    },
+    {
+      "id": 3,
+      "nombre": "Servicios",
+      "icono": "🛠️",
+      "submenu": [
+        {
+          "id": 31,
+          "nombre": "Reparación",
+          "enlace": "/servicios/reparacion"
+        },
+        {
+          "id": 32,
+          "nombre": "Mantenimiento",
+          "enlace": "/servicios/mantenimiento"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "Contacto",
+      "enlace": "/contacto",
+      "icono": "📞"
+    },
+    {
+      "id": 5,
+      "nombre": "Saludar",
+      "icono": "👋",
+      "accion": "saludar"
+    }
+  ]
+}

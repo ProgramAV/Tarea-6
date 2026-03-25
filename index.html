@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Menú Dinámico</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <button id="menuToggle">☰</button>
+
+  <nav id="menu"></nav>
+
+  <h2>Agregar opción</h2>
+
+  <form id="formMenu">
+    <input type="text" id="nombre" placeholder="Nombre" required>
+    <input type="text" id="enlace" placeholder="Enlace">
+    <input type="text" id="icono" placeholder="Icono (emoji)">
+    
+    <select id="padre">
+      <option value="">Menú principal</option>
+    </select>
+
+    <button type="submit">Agregar</button>
+  </form>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
